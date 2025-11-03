@@ -1,0 +1,5 @@
+{
+  "name": "Research Institutions of Karnataka",
+  "description": "An application to explore the educational landscape and research institutions of Karnataka, India, powered by the Gemini API.",
+  "requestFramePermissions": []
+}
